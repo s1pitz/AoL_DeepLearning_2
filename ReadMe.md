@@ -137,10 +137,10 @@ Model hasil training dapat diakses melalui Google Drive berikut:
 
 ## Bi-LSTM Best Weights
 
--
+- https://drive.google.com/drive/folders/10T76AzPNNx8Fk9U37DRb7OWEPdjBnzvW?usp=sharing
 
 ## FinBERT Best Model
 
--
+- https://drive.google.com/drive/folders/1qp35KjKRHN9f-vIPhCGPZW5UT4H0BkCa?usp=sharing
 
 ---
